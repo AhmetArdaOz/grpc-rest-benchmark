@@ -1,0 +1,19 @@
+ Container deney-istemci-1 Recreate 
+ Container deney-istemci-1 Recreated 
+Attaching to istemci-1, sunucu-1
+ Container deney-sunucu-1 Starting 
+ Container deney-sunucu-1 Started 
+ Container deney-istemci-1 Starting 
+ Container deney-istemci-1 Started 
+istemci-1  | tekrar 1 bitti 15:53:45
+istemci-1  | tekrar 2 bitti 15:55:35
+istemci-1  | tekrar 3 bitti 15:57:26
+istemci-1  | tekrar 4 bitti 15:59:16
+istemci-1  | tekrar 5 bitti 16:01:07
+[Kistemci-1 exited with code 0
+ Compose Stopping Aborting on container exit...
+ Container deney-istemci-1 Stopping 
+ Container deney-istemci-1 Stopped 
+ Container deney-sunucu-1 Stopping 
+ Container deney-sunucu-1 Stopped 
+[Ksunucu-1 exited with code 143

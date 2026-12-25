@@ -1,0 +1,66 @@
+goos: linux
+goarch: amd64
+pkg: deney/ortak
+cpu: AMD Ryzen 7 7800X3D 8-Core Processor           
+BenchmarkSerilestirme/json-yaz/1-4         	  466152	       480.5 ns/op	       183.0 bayt	     192 B/op	       1 allocs/op
+BenchmarkSerilestirme/json-yaz/1-4         	  452438	       470.7 ns/op	       183.0 bayt	     192 B/op	       1 allocs/op
+BenchmarkSerilestirme/json-yaz/1-4         	  455398	       478.7 ns/op	       183.0 bayt	     192 B/op	       1 allocs/op
+BenchmarkSerilestirme/json-yaz/1-4         	  493117	       485.3 ns/op	       183.0 bayt	     192 B/op	       1 allocs/op
+BenchmarkSerilestirme/json-yaz/1-4         	  459493	       501.1 ns/op	       183.0 bayt	     192 B/op	       1 allocs/op
+BenchmarkSerilestirme/json-oku/1-4         	  248560	       938.0 ns/op	     144 B/op	       2 allocs/op
+BenchmarkSerilestirme/json-oku/1-4         	  255990	       924.6 ns/op	     144 B/op	       2 allocs/op
+BenchmarkSerilestirme/json-oku/1-4         	  247071	       929.2 ns/op	     144 B/op	       2 allocs/op
+BenchmarkSerilestirme/json-oku/1-4         	  256832	       921.1 ns/op	     144 B/op	       2 allocs/op
+BenchmarkSerilestirme/json-oku/1-4         	  255758	       932.0 ns/op	     144 B/op	       2 allocs/op
+BenchmarkSerilestirme/pb-yaz/1-4           	 1521313	       158.9 ns/op	        81.00 bayt	      96 B/op	       1 allocs/op
+BenchmarkSerilestirme/pb-yaz/1-4           	 1485819	       164.6 ns/op	        81.00 bayt	      96 B/op	       1 allocs/op
+BenchmarkSerilestirme/pb-yaz/1-4           	 1468978	       158.9 ns/op	        81.00 bayt	      96 B/op	       1 allocs/op
+BenchmarkSerilestirme/pb-yaz/1-4           	 1509976	       161.4 ns/op	        81.00 bayt	      96 B/op	       1 allocs/op
+BenchmarkSerilestirme/pb-yaz/1-4           	 1507996	       157.1 ns/op	        81.00 bayt	      96 B/op	       1 allocs/op
+BenchmarkSerilestirme/pb-oku/1-4           	  888472	       262.7 ns/op	     280 B/op	       7 allocs/op
+BenchmarkSerilestirme/pb-oku/1-4           	  878834	       275.7 ns/op	     280 B/op	       7 allocs/op
+BenchmarkSerilestirme/pb-oku/1-4           	  854793	       268.2 ns/op	     280 B/op	       7 allocs/op
+BenchmarkSerilestirme/pb-oku/1-4           	  764593	       268.6 ns/op	     280 B/op	       7 allocs/op
+BenchmarkSerilestirme/pb-oku/1-4           	  889678	       274.4 ns/op	     280 B/op	       7 allocs/op
+BenchmarkSerilestirme/json-yaz/20-4        	   53552	      4504 ns/op	      1755 bayt	    1792 B/op	       1 allocs/op
+BenchmarkSerilestirme/json-yaz/20-4        	   53376	      4310 ns/op	      1755 bayt	    1792 B/op	       1 allocs/op
+BenchmarkSerilestirme/json-yaz/20-4        	   52624	      4651 ns/op	      1755 bayt	    1792 B/op	       1 allocs/op
+BenchmarkSerilestirme/json-yaz/20-4        	   48532	      4567 ns/op	      1755 bayt	    1792 B/op	       1 allocs/op
+BenchmarkSerilestirme/json-yaz/20-4        	   53559	      4350 ns/op	      1755 bayt	    1792 B/op	       1 allocs/op
+BenchmarkSerilestirme/json-oku/20-4        	   25749	      9362 ns/op	    4129 B/op	      15 allocs/op
+BenchmarkSerilestirme/json-oku/20-4        	   25878	      9194 ns/op	    4129 B/op	      15 allocs/op
+BenchmarkSerilestirme/json-oku/20-4        	   26026	      9121 ns/op	    4128 B/op	      15 allocs/op
+BenchmarkSerilestirme/json-oku/20-4        	   26841	      9079 ns/op	    4128 B/op	      15 allocs/op
+BenchmarkSerilestirme/json-oku/20-4        	   25005	      9278 ns/op	    4128 B/op	      15 allocs/op
+BenchmarkSerilestirme/pb-yaz/20-4          	  151818	      1468 ns/op	       882.0 bayt	     896 B/op	       1 allocs/op
+BenchmarkSerilestirme/pb-yaz/20-4          	  162438	      1427 ns/op	       882.0 bayt	     896 B/op	       1 allocs/op
+BenchmarkSerilestirme/pb-yaz/20-4          	  162090	      1391 ns/op	       882.0 bayt	     896 B/op	       1 allocs/op
+BenchmarkSerilestirme/pb-yaz/20-4          	  155074	      1459 ns/op	       882.0 bayt	     896 B/op	       1 allocs/op
+BenchmarkSerilestirme/pb-yaz/20-4          	  160725	      1395 ns/op	       882.0 bayt	     896 B/op	       1 allocs/op
+BenchmarkSerilestirme/pb-oku/20-4          	   85137	      2714 ns/op	    3208 B/op	      69 allocs/op
+BenchmarkSerilestirme/pb-oku/20-4          	   82963	      2728 ns/op	    3208 B/op	      69 allocs/op
+BenchmarkSerilestirme/pb-oku/20-4          	   87717	      2853 ns/op	    3208 B/op	      69 allocs/op
+BenchmarkSerilestirme/pb-oku/20-4          	   83970	      2706 ns/op	    3208 B/op	      69 allocs/op
+BenchmarkSerilestirme/pb-oku/20-4          	   87112	      2747 ns/op	    3208 B/op	      69 allocs/op
+BenchmarkSerilestirme/json-yaz/500-4       	    2136	    106323 ns/op	     41622 bayt	   49259 B/op	       1 allocs/op
+BenchmarkSerilestirme/json-yaz/500-4       	    2034	    106258 ns/op	     41622 bayt	   49160 B/op	       1 allocs/op
+BenchmarkSerilestirme/json-yaz/500-4       	    2048	    105144 ns/op	     41622 bayt	   49263 B/op	       1 allocs/op
+BenchmarkSerilestirme/json-yaz/500-4       	    2127	    104822 ns/op	     41622 bayt	   49259 B/op	       1 allocs/op
+BenchmarkSerilestirme/json-yaz/500-4       	    2150	    104862 ns/op	     41622 bayt	   49258 B/op	       1 allocs/op
+BenchmarkSerilestirme/json-oku/500-4       	    1021	    220744 ns/op	   81074 B/op	     987 allocs/op
+BenchmarkSerilestirme/json-oku/500-4       	    1041	    217731 ns/op	   81069 B/op	     987 allocs/op
+BenchmarkSerilestirme/json-oku/500-4       	    1046	    220735 ns/op	   81080 B/op	     987 allocs/op
+BenchmarkSerilestirme/json-oku/500-4       	    1072	    217814 ns/op	   81069 B/op	     987 allocs/op
+BenchmarkSerilestirme/json-oku/500-4       	    1021	    219404 ns/op	   81080 B/op	     987 allocs/op
+BenchmarkSerilestirme/pb-yaz/500-4         	    6013	     35358 ns/op	     20928 bayt	   21760 B/op	       1 allocs/op
+BenchmarkSerilestirme/pb-yaz/500-4         	    6456	     41235 ns/op	     20928 bayt	   21760 B/op	       1 allocs/op
+BenchmarkSerilestirme/pb-yaz/500-4         	    6574	     37990 ns/op	     20928 bayt	   21760 B/op	       1 allocs/op
+BenchmarkSerilestirme/pb-yaz/500-4         	    7131	     34731 ns/op	     20928 bayt	   21760 B/op	       1 allocs/op
+BenchmarkSerilestirme/pb-yaz/500-4         	    6136	     34448 ns/op	     20928 bayt	   21760 B/op	       1 allocs/op
+BenchmarkSerilestirme/pb-oku/500-4         	    3370	     60880 ns/op	   73480 B/op	    1513 allocs/op
+BenchmarkSerilestirme/pb-oku/500-4         	    3290	     60857 ns/op	   73480 B/op	    1513 allocs/op
+BenchmarkSerilestirme/pb-oku/500-4         	    3860	     59796 ns/op	   73480 B/op	    1513 allocs/op
+BenchmarkSerilestirme/pb-oku/500-4         	    3456	     60437 ns/op	   73480 B/op	    1513 allocs/op
+BenchmarkSerilestirme/pb-oku/500-4         	    4040	     61060 ns/op	   73480 B/op	    1513 allocs/op
+PASS
+ok  	deney/ortak	17.464s

@@ -1,0 +1,25 @@
+ Network deney_default Creating 
+ Network deney_default Creating 
+ Network deney_default Created 
+ Network deney_default Created 
+ Container deney-sunucu-1 Creating 
+ Container deney-sunucu-1 Created 
+ Container deney-istemci-1 Creating 
+ Container deney-istemci-1 Created 
+Attaching to istemci-1, sunucu-1
+ Container deney-sunucu-1 Starting 
+ Container deney-sunucu-1 Started 
+ Container deney-istemci-1 Starting 
+ Container deney-istemci-1 Started 
+istemci-1  | tekrar 1 bitti 16:02:26
+istemci-1  | tekrar 2 bitti 16:03:00
+istemci-1  | tekrar 3 bitti 16:03:34
+istemci-1  | tekrar 4 bitti 16:04:09
+istemci-1  | tekrar 5 bitti 16:04:43
+[Kistemci-1 exited with code 0
+ Compose Stopping Aborting on container exit...
+ Container deney-istemci-1 Stopping 
+ Container deney-istemci-1 Stopped 
+ Container deney-sunucu-1 Stopping 
+ Container deney-sunucu-1 Stopped 
+[Ksunucu-1 exited with code 143
