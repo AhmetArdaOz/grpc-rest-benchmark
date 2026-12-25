@@ -1,0 +1,20 @@
+syntax = "proto3";
+package siparis;
+option go_package = "deney/pb";
+
+message Kalem {
+  string sku = 1;
+  string ad = 2;
+  int32 adet = 3;
+  double fiyat = 4;
+  bool stokta = 5;
+}
+message Siparis {
+  int64 id = 1;
+  string musteri = 2;
+  int64 zaman = 3;
+  string durum = 4;
+  repeated Kalem kalemler = 5;
+}
+message Istek { int32 kalem_sayisi = 1; }
+service SiparisServisi { rpc Getir(Istek) returns (Siparis); }

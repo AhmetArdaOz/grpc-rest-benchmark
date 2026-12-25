@@ -1,0 +1,14 @@
+services:
+  sunucu:
+    image: deney-rest-grpc
+    build: .
+    command: /bin/sunucu
+    cpuset: "0-3"
+    environment: { GOMAXPROCS: "4" }
+  istemci:
+    image: deney-rest-grpc
+    command: ["/bin/istemci", "-istek", "${ISTEK:-100000}", "-tekrar", "${TEKRAR:-5}", "-protokol", "${PROTOKOL:-h1-json,h2-json,h1-pb,grpc}", "-cikti", "/sonuclar/${CIKTI:-olcum.csv}"]
+    cpuset: "4-11"
+    environment: { GOMAXPROCS: "8" }
+    volumes: ["./sonuclar:/sonuclar"]
+    depends_on: [sunucu]
